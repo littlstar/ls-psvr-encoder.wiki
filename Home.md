@@ -73,3 +73,23 @@ Email media@littlstar.com for assistance/accolades.
 
 Copyright 2017 Little Star Media, Inc.
 ```
+
+## Encode a Video!
+
+Now, let's try encoding a video.
+
+Say you have a video on your Desktop called `my360video.mp4`. To encode this video optimally for sideloading into the Littlstar VR Cinema app for PSVR, you may run the following:
+
+```bash
+
+lspe -i ~/Desktop/my360video.mp4
+```
+
+This will create the file `~/Desktop/my360video_psvr.mp4`. If you wanted to change the output directory (i.e. to a USB drive) you may do that with the `-o` flag:
+
+```bash
+
+lspe -i ~/Desktop/my360video.mp4 -o /Volumes/MyUSB
+```
+
+There are more options that you may invoke. Execute `lspe -h` to get a full help menu.
