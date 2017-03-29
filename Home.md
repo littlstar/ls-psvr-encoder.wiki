@@ -38,7 +38,7 @@ To use the encoder, simply run these commands from the terminal:
 
 ```bash
 
-npm install ls-psvr-encoder -g
+npm install littlstar/ls-psvr-encoder -g
 ```
 
 This installs the `lspe` binary into your `/usr/local/bin`. To verify the install was successful, run `lspe -h`. If you get a help output like the one below, then you're gluten!
