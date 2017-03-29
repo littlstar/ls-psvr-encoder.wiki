@@ -72,7 +72,7 @@ Copyright 2017 Little Star Media, Inc.
 
 Now, let's try encoding a video.
 
-Say you have a video on your Desktop called `my360video.mp4`. To encode this video optimally for sideloading into the Littlstar VR Cinema app for PSVR, you may run the following:
+Say you have a monoscopic 360 video on your Desktop called `my360video.mp4`. To encode this video optimally for sideloading into the Littlstar VR Cinema app for PSVR, you may run the following:
 
 ```bash
 
@@ -87,3 +87,19 @@ lspe -i ~/Desktop/my360video.mp4 -o /Volumes/MyUSB
 ```
 
 There are more options that you may invoke. Execute `lspe -h` to get a full help menu.
+
+### More Examples
+
+Encode a 180 degree side-by-side stereoscopic video by invoking the `-d` and `-t` flags:
+
+```bash
+
+lspe -i ~/Desktop/my180sbsvideo.mp4 -d 180 -t sbs
+```
+
+Encode a 360 degree over-under stereoscopic video like so:
+
+```bash
+
+lspe -i ~/Desktop/my360ouvideo.mp4 -d 360 -t ou
+```
