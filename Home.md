@@ -37,3 +37,39 @@ brew install mp4box
 
 brew install node
 ```
+
+## Install the encoder
+
+To use the encoder, simply run these commands from the terminal:
+
+```bash
+
+npm install ls-psvr-encoder -g
+```
+
+This installs the `lspe` binary into your `/usr/local/bin`. To verify the install was successful, run `lspe -h`. If you get a help output like the one below, then you're gluten!
+
+```man
+Usage: /home/gwohl/.npm-global/bin/lspe -i /path/to/video.mp4 [options]
+
+Options:
+  -i, --input            Input video path                             [required]
+  -d, --degrees          Specify video degrees               [choices: 180, 360]
+  -t, --type             Input video type         [choices: "sbs", "ou", "mono"]
+  -o, --outputDirectory  Output directory (default: same as input path)
+  -h, --help             Show help                                     [boolean]
+
+Examples:
+  node /home/gwohl/.npm-global/bin/lspe -i  encode myvideo.mp4 with default
+  myvideo.mp4                               options (360 degrees, monoscopic,
+                                            outputs to same dir as input)
+  node /home/gwohl/.npm-global/bin/lspe -i  encode 180 degree over-under
+  myvideo.mp4 -d 180 -t ou                  stereoscopic video
+  node /home/gwohl/.npm-global/bin/lspe -i  encode 360 degree side-by-side
+  myvideo.mp4 -d 360 -t sbs -o              stereoscopic video, output to
+  /work/encodes                             /work/encodes directory
+
+Email media@littlstar.com for assistance/accolades.
+
+Copyright 2017 Little Star Media, Inc.
+```
