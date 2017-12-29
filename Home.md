@@ -44,28 +44,36 @@ npm install littlstar/ls-psvr-encoder -g
 This installs the `lspe` binary into your `/usr/local/bin`. To verify the install was successful, run `lspe -h`. If you get a help output like the one below, then you're gluten! If you get an error from Node, verify that you're running Node LTS (8.9.0), as older Node versions are not compatible.
 
 ```man
-Usage: lspe -i /path/to/video.mp4 [options]
+Usage: index.js -i /path/to/video.mp4 [options]
 
 Options:
   -i, --input            Input video path                             [required]
-  -d, --degrees          Specify video degrees               [choices: 180, 360]
-  -t, --type             Input video type         [choices: "sbs", "ou", "mono"]
+  -d, --degrees          Specify video degrees, or 0 for flat/fixed-frame
+                                               [required] [choices: 0, 180, 360]
+  -t, --type             Input video type
+                          [choices: "sbs", "ou", "mono", "2d"] [default: "mono"]
+  -p, --platform         Specify the platform target
+            [choices: "psvr", "gear", "daydream", "windowsmr"] [default: "psvr"]
+  -s, --subtitles        Path to subtitle track to overlay on top of video (2dff
+                         only)
   -o, --outputDirectory  Output directory (default: same as input path)
   -h, --help             Show help                                     [boolean]
 
 Examples:
-  lspe -i  encode myvideo.mp4 with default
-  myvideo.mp4                               options (360 degrees, monoscopic,
-                                            outputs to same dir as input)
-  lspe -i  encode 180 degree over-under
-  myvideo.mp4 -d 180 -t ou                  stereoscopic video
-  lspe -i  encode 360 degree side-by-side
-  myvideo.mp4 -d 360 -t sbs -o              stereoscopic video, output to
-  /work/encodes                             /work/encodes directory
+  node index.js -i myvideo.mp4 -d 360 -t    encode 360 degree monoscopic video;
+  mono                                      outputs to same dir as input
+  node index.js -i myvideo.mp4 -d 180 -t    encode 180 degree over-under
+  ou                                        stereoscopic video
+  node index.js -i myvideo.mp4 -d 360 -t    encode 360 degree side-by-side
+  sbs -o /work/encodes                      stereoscopic video, output to
+                                            /work/encodes directory
+  node index.js -i myvideo.mp4 -d 0 -t 2d   encode a 2D flat video with
+  -p windowsmr -s mysubtitles.srt           overlayed subtitles for viewing in
+                                            theater mode for Windows MR
 
 Email media@littlstar.com for assistance/accolades.
 
-Copyright 2017 Little Star Media, Inc.
+Copyright 2018 Little Star Media, Inc.
 ```
 
 # Usage Examples
