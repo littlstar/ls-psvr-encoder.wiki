@@ -41,7 +41,7 @@ To use the encoder, simply run this command from the terminal:
 npm install littlstar/ls-psvr-encoder -g
 ```
 
-This installs the `lspe` binary into your `/usr/local/bin`. To verify the install was successful, run `lspe -h`. If you get a help output like the one below, then you're gluten!
+This installs the `lspe` binary into your `/usr/local/bin`. To verify the install was successful, run `lspe -h`. If you get a help output like the one below, then you're gluten! If you get an error from Node, verify that you're running Node LTS (8.9.0), as older Node versions are not compatible.
 
 ```man
 Usage: lspe -i /path/to/video.mp4 [options]
