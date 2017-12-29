@@ -68,7 +68,7 @@ Email media@littlstar.com for assistance/accolades.
 Copyright 2017 Little Star Media, Inc.
 ```
 
-## Encode a Video!
+# Usage Examples
 
 Now, let's try encoding a video.
 
