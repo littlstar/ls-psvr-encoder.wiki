@@ -107,3 +107,5 @@ Add the -s flag to overlay some subtitles (feature available for 2d fixed-frame 
 
 lspe -i ~/Desktop/my2dffvideo.mp4 -d 0 -t 2d -s ~/Desktop/my2dffsubtitles.srt
 ```
+
+See the [support tables](https://github.com/littlstar/ls-psvr-encoder/wiki/Support-Tables) section for a breakdown of all video flags/options.
