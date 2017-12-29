@@ -34,7 +34,7 @@ brew install node
 
 ## Install the encoder
 
-To use the encoder, simply run these commands from the terminal:
+To use the encoder, simply run this command from the terminal:
 
 ```bash
 
