@@ -72,24 +72,6 @@ Copyright 2017 Little Star Media, Inc.
 
 Now, let's try encoding a video.
 
-Say you have a monoscopic 360 video on your Desktop called `my360video.mp4`. To encode this video optimally for sideloading into the Littlstar VR Cinema app for PSVR, you may run the following:
-
-```bash
-
-lspe -i ~/Desktop/my360video.mp4
-```
-
-This will create the file `~/Desktop/my360video_psvr.mp4`. If you wanted to change the output directory (i.e. to a USB drive) you may do that with the `-o` flag:
-
-```bash
-
-lspe -i ~/Desktop/my360video.mp4 -o /Volumes/MyUSB
-```
-
-There are more options that you may invoke. Execute `lspe -h` to get a full help menu.
-
-### More Examples
-
 Encode a 180 degree side-by-side stereoscopic video by invoking the `-d` and `-t` flags:
 
 ```bash
@@ -102,4 +84,18 @@ Encode a 360 degree over-under stereoscopic video like so:
 ```bash
 
 lspe -i ~/Desktop/my360ouvideo.mp4 -d 360 -t ou
+```
+
+Encode a 2d fixed-frame video by entering the following:
+
+```bash
+
+lspe -i ~/Desktop/my2dffvideo.mp4 -d 0 -t 2d
+```
+
+Add the -s flag to overlay some subtitles (feature available for 2d fixed-frame videos only):
+
+```bash
+
+lspe -i ~/Desktop/my2dffvideo.mp4 -d 0 -t 2d -s ~/Desktop/my2dffsubtitles.srt
 ```
